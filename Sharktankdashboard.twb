@@ -1,0 +1,1872 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0603.1643                               -->
+<workbook original-version='18.1' source-build='2026.2.0 (20262.26.0603.1643)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Shark Tank India Dataset (Shark Tank India Dataset)' inline='true' name='federated.0v1ow8j15o5j4k1eac64o13wcl7f' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Shark Tank India Dataset' name='excel-direct.089nt090adt2b11d5xnt50gdyrqd'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/$ ZENNY $/Desktop/Shark Tank India Dataset.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.089nt090adt2b11d5xnt50gdyrqd' name='Shark Tank India Dataset' table='[&apos;Shark Tank India Dataset$&apos;]' type='table'>
+          <columns gridOrigin='A1:AB129:no:A1:AB129:0' header='yes' outcome='2'>
+            <column datatype='integer' name='1' ordinal='0' />
+            <column datatype='integer' name='pitch_number' ordinal='1' />
+            <column datatype='string' name='brand_name' ordinal='2' />
+            <column datatype='string' name='idea' ordinal='3' />
+            <column datatype='integer' name='deal' ordinal='4' />
+            <column datatype='real' name='pitcher_ask_amount' ordinal='5' />
+            <column datatype='real' name='ask_equity' ordinal='6' />
+            <column datatype='real' name='ask_valuation' ordinal='7' />
+            <column datatype='real' name='deal_amount' ordinal='8' />
+            <column datatype='real' name='deal_equity' ordinal='9' />
+            <column datatype='real' name='deal_valuation' ordinal='10' />
+            <column datatype='integer' name='ashneer_present' ordinal='11' />
+            <column datatype='integer' name='anupam_present' ordinal='12' />
+            <column datatype='integer' name='aman_present' ordinal='13' />
+            <column datatype='integer' name='namita_present' ordinal='14' />
+            <column datatype='integer' name='vineeta_present' ordinal='15' />
+            <column datatype='integer' name='peyush_present' ordinal='16' />
+            <column datatype='integer' name='ghazal_present' ordinal='17' />
+            <column datatype='integer' name='ashneer_deal' ordinal='18' />
+            <column datatype='integer' name='anupam_deal' ordinal='19' />
+            <column datatype='integer' name='aman_deal' ordinal='20' />
+            <column datatype='integer' name='namita_deal' ordinal='21' />
+            <column datatype='integer' name='vineeta_deal' ordinal='22' />
+            <column datatype='integer' name='peyush_deal' ordinal='23' />
+            <column datatype='integer' name='ghazal_deal' ordinal='24' />
+            <column datatype='integer' name='total_sharks_invested' ordinal='25' />
+            <column datatype='real' name='amount_per_shark' ordinal='26' />
+            <column datatype='real' name='equity_per_shark' ordinal='27' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:AB129:no:A1:AB129:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[1]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>1</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pitch_number</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[pitch_number]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>pitch_number</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>brand_name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[brand_name]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>brand_name</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>idea</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[idea]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>idea</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>deal</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[deal]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>deal</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pitcher_ask_amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[pitcher_ask_amount]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>pitcher_ask_amount</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ask_equity</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[ask_equity]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>ask_equity</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ask_valuation</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[ask_valuation]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>ask_valuation</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>deal_amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[deal_amount]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>deal_amount</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>deal_equity</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[deal_equity]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>deal_equity</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>deal_valuation</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[deal_valuation]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>deal_valuation</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ashneer_present</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[ashneer_present]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>ashneer_present</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>anupam_present</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[anupam_present]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>anupam_present</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>aman_present</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[aman_present]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>aman_present</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>namita_present</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[namita_present]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>namita_present</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>vineeta_present</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[vineeta_present]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>vineeta_present</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>peyush_present</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[peyush_present]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>peyush_present</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ghazal_present</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[ghazal_present]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>ghazal_present</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ashneer_deal</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[ashneer_deal]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>ashneer_deal</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>anupam_deal</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[anupam_deal]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>anupam_deal</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>aman_deal</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[aman_deal]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>aman_deal</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>namita_deal</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[namita_deal]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>namita_deal</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>vineeta_deal</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[vineeta_deal]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>vineeta_deal</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>peyush_deal</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[peyush_deal]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>peyush_deal</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ghazal_deal</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[ghazal_deal]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>ghazal_deal</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_sharks_invested</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_sharks_invested]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>total_sharks_invested</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>amount_per_shark</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[amount_per_shark]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>amount_per_shark</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>equity_per_shark</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[equity_per_shark]</local-name>
+            <parent-name>[Shark Tank India Dataset]</parent-name>
+            <remote-alias>equity_per_shark</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Shark Tank India Dataset' datatype='table' name='[__tableau_internal_object_id__].[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]' role='measure' type='quantitative' />
+      <column caption='Aman Deal' datatype='integer' name='[aman_deal]' role='measure' type='quantitative' />
+      <column caption='Aman Present' datatype='integer' name='[aman_present]' role='measure' type='quantitative' />
+      <column caption='Amount Per Shark' datatype='real' name='[amount_per_shark]' role='measure' type='quantitative' />
+      <column caption='Anupam Deal' datatype='integer' name='[anupam_deal]' role='measure' type='quantitative' />
+      <column caption='Anupam Present' datatype='integer' name='[anupam_present]' role='measure' type='quantitative' />
+      <column caption='Ashneer Deal' datatype='integer' name='[ashneer_deal]' role='measure' type='quantitative' />
+      <column caption='Ashneer Present' datatype='integer' name='[ashneer_present]' role='measure' type='quantitative' />
+      <column caption='Ask Equity' datatype='real' name='[ask_equity]' role='measure' type='quantitative' />
+      <column caption='Ask Valuation' datatype='real' name='[ask_valuation]' role='measure' type='quantitative' />
+      <column caption='Brand Name' datatype='string' name='[brand_name]' role='dimension' type='nominal' />
+      <column aggregation='Sum' caption='Deal' datatype='integer' name='[deal]' role='dimension' type='ordinal' />
+      <column caption='Deal Amount' datatype='real' name='[deal_amount]' role='measure' type='quantitative' />
+      <column caption='Deal Equity' datatype='real' name='[deal_equity]' role='measure' type='quantitative' />
+      <column caption='Deal Valuation' datatype='real' name='[deal_valuation]' role='measure' type='quantitative' />
+      <column caption='Equity Per Shark' datatype='real' name='[equity_per_shark]' role='measure' type='quantitative' />
+      <column caption='Ghazal Deal' datatype='integer' name='[ghazal_deal]' role='measure' type='quantitative' />
+      <column caption='Ghazal Present' datatype='integer' name='[ghazal_present]' role='measure' type='quantitative' />
+      <column caption='Idea' datatype='string' name='[idea]' role='dimension' type='nominal' />
+      <column caption='Namita Deal' datatype='integer' name='[namita_deal]' role='measure' type='quantitative' />
+      <column caption='Namita Present' datatype='integer' name='[namita_present]' role='measure' type='quantitative' />
+      <column caption='Peyush Deal' datatype='integer' name='[peyush_deal]' role='measure' type='quantitative' />
+      <column caption='Peyush Present' datatype='integer' name='[peyush_present]' role='measure' type='quantitative' />
+      <column caption='Pitch Number' datatype='integer' name='[pitch_number]' role='measure' type='quantitative' />
+      <column caption='Pitcher Ask Amount' datatype='real' name='[pitcher_ask_amount]' role='measure' type='quantitative' />
+      <column caption='Total Sharks Invested' datatype='integer' name='[total_sharks_invested]' role='measure' type='quantitative' />
+      <column caption='Vineeta Deal' datatype='integer' name='[vineeta_deal]' role='measure' type='quantitative' />
+      <column caption='Vineeta Present' datatype='integer' name='[vineeta_present]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/$ZENNY~1/AppData/Local/Temp/TableauTemp/#TableauTemp_0tdg2wu0mc9anl17psn3l1n2yqpn.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='06/30/2026 03:46:05 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>1</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[1]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>1</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>36</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>pitch_number</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[pitch_number]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>pitch_number</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>brand_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[brand_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>brand_name</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>118</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>idea</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[idea]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>idea</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>118</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>deal</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[deal]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>deal</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>pitcher_ask_amount</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[pitcher_ask_amount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>pitcher_ask_amount</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>27</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ask_equity</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[ask_equity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ask_equity</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>18</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ask_valuation</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[ask_valuation]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ask_valuation</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>49</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>deal_amount</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[deal_amount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>deal_amount</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>22</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>deal_equity</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[deal_equity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>deal_equity</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>29</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>deal_valuation</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[deal_valuation]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>deal_valuation</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>40</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ashneer_present</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[ashneer_present]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ashneer_present</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>anupam_present</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[anupam_present]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>anupam_present</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>aman_present</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[aman_present]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>aman_present</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>namita_present</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[namita_present]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>namita_present</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>vineeta_present</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[vineeta_present]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>vineeta_present</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>peyush_present</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[peyush_present]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>peyush_present</remote-alias>
+              <ordinal>16</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ghazal_present</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[ghazal_present]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ghazal_present</remote-alias>
+              <ordinal>17</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ashneer_deal</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[ashneer_deal]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ashneer_deal</remote-alias>
+              <ordinal>18</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>anupam_deal</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[anupam_deal]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>anupam_deal</remote-alias>
+              <ordinal>19</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>aman_deal</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[aman_deal]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>aman_deal</remote-alias>
+              <ordinal>20</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>namita_deal</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[namita_deal]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>namita_deal</remote-alias>
+              <ordinal>21</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>vineeta_deal</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[vineeta_deal]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>vineeta_deal</remote-alias>
+              <ordinal>22</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>peyush_deal</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[peyush_deal]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>peyush_deal</remote-alias>
+              <ordinal>23</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ghazal_deal</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[ghazal_deal]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ghazal_deal</remote-alias>
+              <ordinal>24</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_sharks_invested</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[total_sharks_invested]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_sharks_invested</remote-alias>
+              <ordinal>25</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>amount_per_shark</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[amount_per_shark]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>amount_per_shark</remote-alias>
+              <ordinal>26</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>28</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>equity_per_shark</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[equity_per_shark]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>equity_per_shark</remote-alias>
+              <ordinal>27</ordinal>
+              <family>Shark Tank India Dataset</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>36</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Shark Tank India Dataset' id='Shark Tank India Dataset_7DCAE98CB09E43638946EA5288E28097'>
+            <properties context=''>
+              <relation connection='excel-direct.089nt090adt2b11d5xnt50gdyrqd' name='Shark Tank India Dataset' table='[&apos;Shark Tank India Dataset$&apos;]' type='table'>
+                <columns gridOrigin='A1:AB129:no:A1:AB129:0' header='yes' outcome='2'>
+                  <column datatype='integer' name='1' ordinal='0' />
+                  <column datatype='integer' name='pitch_number' ordinal='1' />
+                  <column datatype='string' name='brand_name' ordinal='2' />
+                  <column datatype='string' name='idea' ordinal='3' />
+                  <column datatype='integer' name='deal' ordinal='4' />
+                  <column datatype='real' name='pitcher_ask_amount' ordinal='5' />
+                  <column datatype='real' name='ask_equity' ordinal='6' />
+                  <column datatype='real' name='ask_valuation' ordinal='7' />
+                  <column datatype='real' name='deal_amount' ordinal='8' />
+                  <column datatype='real' name='deal_equity' ordinal='9' />
+                  <column datatype='real' name='deal_valuation' ordinal='10' />
+                  <column datatype='integer' name='ashneer_present' ordinal='11' />
+                  <column datatype='integer' name='anupam_present' ordinal='12' />
+                  <column datatype='integer' name='aman_present' ordinal='13' />
+                  <column datatype='integer' name='namita_present' ordinal='14' />
+                  <column datatype='integer' name='vineeta_present' ordinal='15' />
+                  <column datatype='integer' name='peyush_present' ordinal='16' />
+                  <column datatype='integer' name='ghazal_present' ordinal='17' />
+                  <column datatype='integer' name='ashneer_deal' ordinal='18' />
+                  <column datatype='integer' name='anupam_deal' ordinal='19' />
+                  <column datatype='integer' name='aman_deal' ordinal='20' />
+                  <column datatype='integer' name='namita_deal' ordinal='21' />
+                  <column datatype='integer' name='vineeta_deal' ordinal='22' />
+                  <column datatype='integer' name='peyush_deal' ordinal='23' />
+                  <column datatype='integer' name='ghazal_deal' ordinal='24' />
+                  <column datatype='integer' name='total_sharks_invested' ordinal='25' />
+                  <column datatype='real' name='amount_per_shark' ordinal='26' />
+                  <column datatype='real' name='equity_per_shark' ordinal='27' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Shark Tank India Dataset (Shark Tank India Dataset)' name='federated.0v1ow8j15o5j4k1eac64o13wcl7f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0v1ow8j15o5j4k1eac64o13wcl7f'>
+            <column caption='Brand Name' datatype='string' name='[brand_name]' role='dimension' type='nominal' />
+            <column-instance column='[pitch_number]' derivation='Count' name='[cnt:pitch_number:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[brand_name]' derivation='None' name='[none:brand_name:nk]' pivot='key' type='nominal' />
+            <column caption='Pitch Number' datatype='integer' name='[pitch_number]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[none:brand_name:nk]</rows>
+        <cols>[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[cnt:pitch_number:qk]</cols>
+      </table>
+      <simple-id uuid='{B58ECE42-8CC6-48E5-80BF-06508A2B9780}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Shark Tank India Dataset (Shark Tank India Dataset)' name='federated.0v1ow8j15o5j4k1eac64o13wcl7f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0v1ow8j15o5j4k1eac64o13wcl7f'>
+            <column-instance column='[pitch_number]' derivation='Count' name='[cnt:pitch_number:qk]' pivot='key' type='quantitative' />
+            <column aggregation='Sum' caption='Deal' datatype='integer' name='[deal]' role='dimension' type='ordinal' />
+            <column-instance column='[deal]' derivation='None' name='[none:deal:ok]' pivot='key' type='ordinal' />
+            <column caption='Pitch Number' datatype='integer' name='[pitch_number]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[none:deal:ok]</rows>
+        <cols>[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[cnt:pitch_number:qk]</cols>
+      </table>
+      <simple-id uuid='{B364EC04-E757-427D-9D3D-E9CC1B67BB9C}' />
+    </worksheet>
+    <worksheet name='Sheet 3'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Shark Tank India Dataset (Shark Tank India Dataset)' name='federated.0v1ow8j15o5j4k1eac64o13wcl7f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0v1ow8j15o5j4k1eac64o13wcl7f'>
+            <column caption='Aman Present' datatype='integer' name='[aman_present]' role='measure' type='quantitative' />
+            <column caption='Anupam Present' datatype='integer' name='[anupam_present]' role='measure' type='quantitative' />
+            <column caption='Ashneer Present' datatype='integer' name='[ashneer_present]' role='measure' type='quantitative' />
+            <column caption='Ghazal Present' datatype='integer' name='[ghazal_present]' role='measure' type='quantitative' />
+            <column caption='Namita Present' datatype='integer' name='[namita_present]' role='measure' type='quantitative' />
+            <column caption='Peyush Present' datatype='integer' name='[peyush_present]' role='measure' type='quantitative' />
+            <column-instance column='[aman_present]' derivation='Sum' name='[sum:aman_present:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[anupam_present]' derivation='Sum' name='[sum:anupam_present:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[ashneer_present]' derivation='Sum' name='[sum:ashneer_present:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[ghazal_present]' derivation='Sum' name='[sum:ghazal_present:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[namita_present]' derivation='Sum' name='[sum:namita_present:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[peyush_present]' derivation='Sum' name='[sum:peyush_present:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[vineeta_present]' derivation='Sum' name='[sum:vineeta_present:qk]' pivot='key' type='quantitative' />
+            <column caption='Vineeta Present' datatype='integer' name='[vineeta_present]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[sum:aman_present:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[sum:anupam_present:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[sum:ashneer_present:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[sum:ghazal_present:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[sum:namita_present:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[sum:peyush_present:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[sum:vineeta_present:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[Multiple Values]' field-type='quantitative' max='194.07037139544084' min='42.671562673943669' range-type='fixed' scope='cols' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[:Measure Names]</rows>
+        <cols>[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[Multiple Values]</cols>
+      </table>
+      <simple-id uuid='{025B1E2F-C593-4222-B2EA-E7412294580D}' />
+    </worksheet>
+    <worksheet name='Sheet 4'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Shark Tank India Dataset (Shark Tank India Dataset)' name='federated.0v1ow8j15o5j4k1eac64o13wcl7f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0v1ow8j15o5j4k1eac64o13wcl7f'>
+            <column caption='Aman Deal' datatype='integer' name='[aman_deal]' role='measure' type='quantitative' />
+            <column caption='Anupam Deal' datatype='integer' name='[anupam_deal]' role='measure' type='quantitative' />
+            <column caption='Ashneer Deal' datatype='integer' name='[ashneer_deal]' role='measure' type='quantitative' />
+            <column caption='Ghazal Deal' datatype='integer' name='[ghazal_deal]' role='measure' type='quantitative' />
+            <column caption='Namita Deal' datatype='integer' name='[namita_deal]' role='measure' type='quantitative' />
+            <column caption='Peyush Deal' datatype='integer' name='[peyush_deal]' role='measure' type='quantitative' />
+            <column-instance column='[aman_deal]' derivation='Sum' name='[sum:aman_deal:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[anupam_deal]' derivation='Sum' name='[sum:anupam_deal:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[ashneer_deal]' derivation='Sum' name='[sum:ashneer_deal:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[ghazal_deal]' derivation='Sum' name='[sum:ghazal_deal:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[namita_deal]' derivation='Sum' name='[sum:namita_deal:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[peyush_deal]' derivation='Sum' name='[sum:peyush_deal:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[vineeta_deal]' derivation='Sum' name='[sum:vineeta_deal:qk]' pivot='key' type='quantitative' />
+            <column caption='Vineeta Deal' datatype='integer' name='[vineeta_deal]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[sum:aman_deal:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[sum:anupam_deal:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[sum:ashneer_deal:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[sum:ghazal_deal:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[sum:namita_deal:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[sum:peyush_deal:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[sum:vineeta_deal:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[:Measure Names]</rows>
+        <cols>[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[Multiple Values]</cols>
+      </table>
+      <simple-id uuid='{4D761C3B-8F9A-49C6-A3B4-B32C8A5FE917}' />
+    </worksheet>
+    <worksheet name='Sheet 5'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Shark Tank India Dataset (Shark Tank India Dataset)' name='federated.0v1ow8j15o5j4k1eac64o13wcl7f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0v1ow8j15o5j4k1eac64o13wcl7f'>
+            <column caption='Brand Name' datatype='string' name='[brand_name]' role='dimension' type='nominal' />
+            <column caption='Deal Amount' datatype='real' name='[deal_amount]' role='measure' type='quantitative' />
+            <column-instance column='[brand_name]' derivation='None' name='[none:brand_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[deal_amount]' derivation='Sum' name='[sum:deal_amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[none:brand_name:nk]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([deal_amount])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:brand_name:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[none:brand_name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[none:brand_name:nk]</rows>
+        <cols>[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[sum:deal_amount:qk]</cols>
+      </table>
+      <simple-id uuid='{6FAA4657-8687-4FE1-A762-6770974CEB6E}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run><![CDATA[Shark Tank India deal Analysis Dashboard<Sheet Name>]]></run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='Shark Tank India Dataset (Shark Tank India Dataset)' name='federated.0v1ow8j15o5j4k1eac64o13wcl7f' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0v1ow8j15o5j4k1eac64o13wcl7f'>
+        <column caption='Brand Name' datatype='string' name='[brand_name]' role='dimension' type='nominal' />
+        <column-instance column='[brand_name]' derivation='None' name='[none:brand_name:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98168' id='11' param='horz' type-v2='layout-flow' w='99034' x='483' y='916'>
+            <zone h='98168' id='8' param='vert' type-v2='layout-flow' w='89378' x='483' y='916'>
+              <zone h='5727' id='9' type-v2='title' w='89378' x='483' y='916'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='92441' id='6' type-v2='layout-basic' w='89378' x='483' y='6643'>
+                <zone h='92441' id='5' name='Sheet 5' w='89378' x='483' y='6643'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+            <zone fixed-size='160' h='98168' id='10' is-fixed='true' param='vert' type-v2='layout-flow' w='9656' x='89861' y='916'>
+              <zone h='98168' id='12' name='Sheet 5' param='[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[none:brand_name:nk]' type-v2='filter' values='database' w='9656' x='89861' y='916'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run><![CDATA[Shark Tank India deal Analysis Dashboard<Sheet Name>]]></run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='14' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98168' id='13' param='vert' type-v2='layout-flow' w='99034' x='483' y='916'>
+                <zone h='5727' id='9' type-v2='title' w='89378' x='483' y='916'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='98168' id='12' mode='checkdropdown' name='Sheet 5' param='[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[none:brand_name:nk]' type-v2='filter' values='database' w='9656' x='89861' y='916'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='92441' id='5' is-fixed='true' name='Sheet 5' w='89378' x='483' y='6643'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{948CDE41-06C2-427F-A09F-88517BC4BF97}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{E25D8317-2B0C-4B91-BED5-2864628AB9D5}' />
+    </window>
+    <window class='worksheet' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <default-map-tool-selection tool='2' />
+      </viewpoint>
+      <simple-id uuid='{2D891256-D332-4AC4-ABB7-392DB0E4ABE7}' />
+    </window>
+    <window class='worksheet' name='Sheet 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{B7A4AE71-7B07-4F9B-82D4-1C5980766A9C}' />
+    </window>
+    <window class='worksheet' name='Sheet 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{FD03D6BA-FF3D-40B4-922F-4D9C67002CD2}' />
+    </window>
+    <window class='worksheet' name='Sheet 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0v1ow8j15o5j4k1eac64o13wcl7f].[none:brand_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{C08D9675-5CC3-426B-B3F6-DE8B3041F64C}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Sheet 5' />
+      </viewpoints>
+      <active id='5' />
+      <simple-id uuid='{A5E22B8C-60DB-426E-8445-DD21B8F4FEB8}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 5' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
